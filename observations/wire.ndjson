@@ -1,0 +1,28 @@
+{"cursor": 1, "at": 0, "source": "office", "kind": "grant", "fields": {"id": "a7", "station": "A", "terminals": ["w1", "w2"], "gateway": "g-old", "relay": true, "request": true, "valid_s": [0, 170], "stamp": "signed-a7"}}
+{"cursor": 2, "at": 0, "source": "office", "kind": "grant", "fields": {"id": "b7", "station": "B", "terminals": ["w3"], "gateway": "g-old", "relay": true, "request": true, "valid_s": [0, 230], "stamp": "signed-b7"}}
+{"cursor": 3, "at": 5, "source": "w1", "kind": "attached", "fields": {"terminal": "w1", "gateway": "g-old", "grant": "a7", "boot": "S", "local_session": "s7", "at_s": 5}}
+{"cursor": 4, "at": 7, "source": "w2", "kind": "attached", "fields": {"terminal": "w2", "gateway": "g-old", "grant": null, "boot": "T", "local_session": "l7", "observed_grants": ["a7"], "at_s": 7}}
+{"cursor": 5, "at": 7, "source": "g-old", "kind": "connectivity", "fields": {"gateway": "g-old", "terminal": "w1", "up": true, "at_s": 7}}
+{"cursor": 6, "at": 7, "source": "g-old", "kind": "connectivity", "fields": {"gateway": "g-old", "terminal": "w2", "up": true, "at_s": 7}}
+{"cursor": 7, "at": 8, "source": "w3", "kind": "attached", "fields": {"terminal": "w3", "gateway": "g-old", "grant": "b7", "boot": "U", "local_session": "r7", "at_s": 8}}
+{"cursor": 8, "at": 55, "source": "desk", "kind": "request", "fields": {"ref": "once-1", "terminal": "w2", "expires_s": 155}}
+{"cursor": 9, "at": 56, "source": "g-old", "kind": "claim", "fields": {"ref": "once-1", "gateway": "g-old", "terminal": "w2", "boot": "T", "local_ref": "job1", "phase": "picked"}}
+{"cursor": 10, "at": 59, "source": "desk", "kind": "request", "fields": {"ref": "once-2", "terminal": "w1", "expires_s": 126}}
+{"cursor": 11, "at": 62, "source": "g-old", "kind": "claim", "fields": {"ref": "once-2", "gateway": "g-old", "terminal": "w1", "boot": "S", "local_ref": "job1", "phase": "picked"}}
+{"cursor": 12, "at": 66, "source": "office", "kind": "grant", "fields": {"id": "a8", "station": "A", "terminals": ["w1", "w2"], "gateway": "g-new", "relay": true, "request": false, "valid_s": [66, 200], "stamp": "signed-a8"}}
+{"cursor": 13, "at": 71, "source": "w1", "kind": "attached", "fields": {"terminal": "w1", "gateway": "g-new", "grant": "a8", "boot": "S", "local_session": "s8", "at_s": 71}}
+{"cursor": 14, "at": 75, "source": "office", "kind": "revoke", "fields": {"id": "a7", "effective_s": 75, "reason": "班组换约"}}
+{"cursor": 15, "at": 79, "source": "g-old", "kind": "reading", "fields": {"terminal": "w2", "gateway": "g-old", "grant": "a7", "boot": "T", "seq": 22, "bounds": [57, 59], "mm": 1210}}
+{"cursor": 16, "at": 81, "source": "g-old", "kind": "reading", "fields": {"terminal": "w2", "gateway": "g-old", "grant": "a7", "boot": "T", "seq": 23, "bounds": [74, 81], "mm": 1240}}
+{"cursor": 17, "at": 84, "source": "g-old", "kind": "reading", "fields": {"terminal": "w3", "gateway": "g-old", "grant": "b7", "boot": "U", "seq": 26, "bounds": [80, 82], "mm": 1480}}
+{"cursor": 18, "at": 85, "source": "office", "kind": "grant", "fields": {"id": "a9", "station": "A", "terminals": ["w1", "w2"], "gateway": "g-new", "relay": true, "request": true, "valid_s": [85, 210], "stamp": "signed-a9"}}
+{"cursor": 19, "at": 85, "source": "g-new", "kind": "connectivity", "fields": {"gateway": "g-new", "terminal": "w1", "up": true, "at_s": 85}}
+{"cursor": 20, "at": 93, "source": "w2", "kind": "attached", "fields": {"terminal": "w2", "gateway": "g-new", "grant": null, "boot": "T", "local_session": "l9", "observed_grants": ["a8", "a9"], "at_s": 93}}
+{"cursor": 21, "at": 97, "source": "w1", "kind": "attached", "fields": {"terminal": "w1", "gateway": "g-new", "grant": "a9", "boot": "S", "local_session": "s9", "at_s": 97}}
+{"cursor": 22, "at": 99, "source": "g-old", "kind": "connectivity", "fields": {"gateway": "g-old", "terminal": "w1", "up": false, "at_s": 99}}
+{"cursor": 23, "at": 102, "source": "g-old", "kind": "claim", "fields": {"ref": "once-2", "gateway": "g-old", "terminal": "w1", "boot": "S", "local_ref": "job1", "phase": "unused"}}
+{"cursor": 24, "at": 109, "source": "g-new", "kind": "connectivity", "fields": {"gateway": "g-new", "terminal": "w2", "up": true, "at_s": 109}}
+{"cursor": 25, "at": 110, "source": "g-new", "kind": "claim", "fields": {"ref": "once-2", "gateway": "g-new", "terminal": "w1", "boot": "S", "local_ref": "job1", "phase": "picked"}}
+{"cursor": 26, "at": 114, "source": "g-old", "kind": "result", "fields": {"terminal": "w2", "gateway": "g-old", "boot": "T", "local_ref": "job1", "original_ref": null, "bounds": [70, 72], "mm": 1255}}
+{"cursor": 27, "at": 118, "source": "g-new", "kind": "result", "fields": {"terminal": "w1", "gateway": "g-new", "boot": "S", "local_ref": "job1", "original_ref": "once-2", "bounds": [111, 112], "mm": 1380}}
+{"cursor": 28, "at": 130, "source": "g-old", "kind": "reading", "fields": {"terminal": "w2", "gateway": "g-old", "grant": "a7", "boot": "T", "seq": 24, "bounds": [108, 110], "mm": 1430}}

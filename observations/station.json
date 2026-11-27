@@ -1,0 +1,30 @@
+{
+  "id": "pump-exchange-k4",
+  "stations": {
+    "A": [
+      "w1",
+      "w2"
+    ],
+    "B": [
+      "w3"
+    ]
+  },
+  "terminals": {
+    "w1": {
+      "ack": "grant"
+    },
+    "w2": {
+      "ack": "session"
+    },
+    "w3": {
+      "ack": "grant"
+    }
+  },
+  "gateways": [
+    "g-old",
+    "g-new"
+  ],
+  "request_ops": [
+    "sample_once"
+  ]
+}
